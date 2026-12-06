@@ -22,7 +22,9 @@
 \opts{5m/s}{10m/s}{36m/s}{72m/s}{144m/s}\ShowSolution{7}
 \q{8}{一個質量為 $m$ 的衛星於地表等待發射，工程師在計算燃料的時候出了錯，將原本欲繞地球表面同步運動的能量，算成了克服引力束縛所需的最小動能。請問多出了多少不必要的能量？其中 $G$ 為重力常數、$R$ 為地球半徑、$M$ 為地球質量。}
 \opts{$\frac{GMm}{2R}$}{$\frac{GMm}{\sqrt2 R}$}{$\frac{GMm}{R}$}{$\frac{\sqrt2 GMm}{R}$}{$\frac{2GMm}{R}$}\ShowSolution{8}
-\newpage
+% 空白卷保留原稿分頁；詳解版依內容長度自然分頁。
+\ifshowsolutions\par\medskip\else\newpage\fi
+\ifshowsolutions\begin{samepage}\fi
 \par\underline{\textbf{第9～10題為題組}}\par\nopagebreak
 \q{9}{外太空中有一雙星系統 A 與 B、質量分別為 $m$ 與 $3m$，兩者相距 $R$，並繞其共同質心作等速率圓周運動。忽略外力作用，試以質心為參考點，求此系統的角動量為多少？}
 \begin{center}\begin{tikzpicture}
@@ -33,7 +35,9 @@
 \draw[->,>=Stealth] (-.22,-.3) to[bend right=12] (-.38,-1.05);
 \draw[->,>=Stealth] (3.18,-1.28) to[bend right=12] (3.1,-.55);
 \end{tikzpicture}\end{center}
-\opts{$\sqrt{Gm^3R}$}{$\frac54\sqrt{Gm^3R}$}{$\frac43\sqrt{Gm^3R}$}{$\frac32\sqrt{Gm^3R}$}{$2\sqrt{Gm^3R}$}\ShowSolution{9}
+\opts{$\sqrt{Gm^3R}$}{$\frac54\sqrt{Gm^3R}$}{$\frac43\sqrt{Gm^3R}$}{$\frac32\sqrt{Gm^3R}$}{$2\sqrt{Gm^3R}$}
+\ifshowsolutions\end{samepage}\fi
+\ShowSolution{9}
 \q{10}{承上題，若以無窮遠處為重力位能之零位面，則系統總能量為多少？（注意正負號）}
 \opts{$\frac{3Gm^2}{-R}$}{$\frac{3Gm^2}{-2R}$}{$0$}{$\frac{3GMm}{R}$}{$\frac{3Gm^2}{2R}$}\ShowSolution{10}
 \par\underline{\textbf{第11～12題為題組，請閱讀以下敘述後回答}}\par\nopagebreak
@@ -48,7 +52,7 @@
 \AnswerSpace{11}{12mm}
 \q{12}{承上題，在磁鐵的右側放置兩個小鋼珠，在進行完全彈性碰撞後，左側的小球及磁鐵都靜止，僅有最右側的小球飛出。則最右側的小鋼珠達無限遠處時所剩速率為何？}
 \opts{$\frac B{3r}$}{$\frac B{4r}$}{$\frac{5B}{12r}$}{$\sqrt{\frac{5B}{6rm}}$}{$\sqrt{\frac B{2rm}}$}\ShowSolution{12}
-\newpage
+\ifshowsolutions\par\medskip\else\newpage\fi
 \textbf{二、第13～17題為多選題}，每題有5個選項，其中至少有一個是正確的選項。各題之選項獨立判定，所有選項均答對者得5分，答錯一個選項者得3分，答錯二個選項者得1分，答錯三個以上或未作答者得0分，共25分。
 \q{13}{兩質點沿同一直線作正向完全彈性碰撞。試問在碰撞前後，下列哪些敘述必定成立？}
 \opt{A}{系統總動能守恆。}\opt{B}{系統動量總和\textbf{量值}不變。}\opt{C}{系統動量總和\textbf{方向}不變。}\opt{D}{相對速度\textbf{量值}不變。}\opt{E}{相對速度\textbf{方向}不變。}\ShowSolution{13}
@@ -70,7 +74,7 @@
 \opt{A}{物體在運動過程中力學能守恆。}\opt{B}{物體在最高點時速率一定為 $\sqrt{gR}$。}\opt{C}{若物體恰能完成圓周運動，則於與圓心同高度之位置時，其向心力為 $3mg$。}\opt{D}{若物體恰能完成圓周運動，則在最高點時繩張力（或正向力）為0。}\opt{E}{物體在最低點時所受繩張力（或正向力）最大。}\ShowSolution{16}
 \q{17}{質量為 $m$ 的小球靜止在半徑為 $R$ 的鉛直圓形軌道前，若以下列物體和此小球進行一維正向彈性碰撞，則哪些可以使小球成功通過此鉛直圓形軌道？}
 \opt{A}{質量為 $m$，速度為 $4\sqrt{gR}$}\opt{B}{質量為 $2m$，速度為 $\sqrt{gR}$}\opt{C}{質量為 $2m$，速度為 $\sqrt{2gR}$}\opt{D}{質量為 $2m$，$2\sqrt{gR}$}\opt{E}{質量為 $100m$，速度為 $\sqrt{gR}$}\ShowSolution{17}
-\newpage
+\ifshowsolutions\par\medskip\else\newpage\fi
 \textbf{三、混合題}（手寫題請用黑色原子筆作答於答案卷，須列出計算過程，否則不予計分。依各題配分，共27分）
 \q{18}{投球可以視為是以手對球做功的過程，不計任何阻力，請回答以下問題並寫出推測的原因及過程。}
 \begin{minipage}[t]{.74\linewidth}\vspace{0pt}
@@ -105,7 +109,7 @@
 \q{20}{右圖是一個衝擊擺，可用來測量子彈的速度，將質量為 $m$ 的子彈射入質量為 $M$ 的木塊，且子彈陷於木塊中後合為一體，以擺長 $R$ 為圓心擺動，忽略任何阻力，請以木塊質量 $M$、子彈質量 $m$ 和半徑 $R$ 表示，回答下列問題。}
 \begin{center}\begin{tikzpicture}[scale=.75]\fill (0,2) circle(2pt);\draw (0,2)--(0,0);\draw[fill=gray!20,rounded corners=2pt] (-.5,-.4) rectangle (.5,0) node[midway]{$M$};\draw[->,thick] (-2,-.2)--(-.6,-.2) node[midway,below]{$m$};\end{tikzpicture}\end{center}
 20.1：子彈之速度至少要為多少，衝擊擺才能在撞擊後進行鉛直面圓周運動？（3）\par\AnswerSpace{20.1}{5mm}
-20.2：承上題、撞擊前後系統損失之能量為多少？（3）\par\AnswerSpace{20.2}{5mm}
+20.2：承上題、撞擊前後系統損失之能量為多少？（3）\par\ifshowsolutions\nopagebreak[4]\fi\AnswerSpace{20.2}{5mm}
 20.3：承20.1，當擺繩和原本之夾角呈 $60^\circ$ 時，繩張力量值為多少？（5）\ShowSolution{20.3}
 \par\medskip
 \begin{center}\textbf{【試題結束，提醒：檢查試卷、答案卡是否都已寫上班級姓名座號。】}\end{center}

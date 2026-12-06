@@ -1,28 +1,242 @@
-% 僅由 ans/main.tex 載入。請將「詳解待補。」替換成核對後的答案與推導。
-% 題號對應 questions.tex 的 \ShowSolution 或 \AnswerSpace；子題使用 18.1 等編號。
-% 可在第二個參數內使用數學式、多段文字與 TikZ 圖。
-\DeclareSolution{1}{詳解待補。}
-\DeclareSolution{2}{詳解待補。}
-\DeclareSolution{3}{詳解待補。}
-\DeclareSolution{4}{詳解待補。}
-\DeclareSolution{5}{詳解待補。}
-\DeclareSolution{6}{詳解待補。}
-\DeclareSolution{7}{詳解待補。}
-\DeclareSolution{8}{詳解待補。}
-\DeclareSolution{9}{詳解待補。}
-\DeclareSolution{10}{詳解待補。}
-\DeclareSolution{11}{詳解待補。}
-\DeclareSolution{12}{詳解待補。}
-\DeclareSolution{13}{詳解待補。}
-\DeclareSolution{14}{詳解待補。}
-\DeclareSolution{15}{詳解待補。}
-\DeclareSolution{16}{詳解待補。}
-\DeclareSolution{17}{詳解待補。}
-\DeclareSolution{18.1}{詳解待補。}
-\DeclareSolution{18.2}{詳解待補。}
-\DeclareSolution{19.1}{詳解待補。}
-\DeclareSolution{19.2}{詳解待補。}
-\DeclareSolution{19.3}{詳解待補。}
-\DeclareSolution{20.1}{詳解待補。}
-\DeclareSolution{20.2}{詳解待補。}
-\DeclareSolution{20.3}{詳解待補。}
+% 僅由 ans/main.tex 載入；保留原題，於必要處註明出題模型的假設。
+% 題號對應 questions.tex 的 \ShowSolution 或 \AnswerSpace。
+\DeclareSolution{1}{
+  \textbf{答案：D。} 一維完全彈性碰撞後，鋼珠速度為
+  \[
+    v_1'=\frac{m_1-m_2}{m_1+m_2}u_1
+    =\frac{2-4}{2+4}\times6=-2\,\mathrm{m/s}\text{。}
+  \]
+}
+\DeclareSolution{2}{
+  \textbf{答案：A（假設沿兩點連線運動）。}
+  平均速度為 $\overline{\vec v}=(0.3,-0.4)\,\mathrm{m/s}$。
+  沿直線運動時，可用起點位置向量計算平均角動量：
+  \[
+    \overline L_z=m\bigl(\vec r_i\times\overline{\vec v}\bigr)_z
+    =1\,[0\times(-0.4)-4\times0.3]
+    =-1.2\,\mathrm{kg\,m^2/s}\text{。}
+  \]
+  題目未明定路徑；若不假設沿直線運動，僅憑起終點及時間無法唯一決定答案。
+}
+\DeclareSolution{3}{
+  \textbf{答案：A。} 設振幅為 $A$、離平衡點的位移為 $x$。
+  由 $K:U=3:1$，彈力位能占總能量的 $1/4$，故
+  \[
+    \frac{U}{E}=\frac{\tfrac12kx^2}{\tfrac12kA^2}
+    =\frac14\quad\Rightarrow\quad |x|=\frac A2\text{。}
+  \]
+}
+\DeclareSolution{4}{
+  \textbf{答案：B。} 子彈原有動能全部用來克服阻力：
+  \[
+    \frac12(0.001)v^2=Fd=2500\times0.05=125\,\mathrm J
+    \quad\Rightarrow\quad v=500\,\mathrm{m/s}\text{。}
+  \]
+}
+\DeclareSolution{5}{
+  \textbf{答案：C。} B 子彈的質量為 A 的4倍，阻力也為4倍。
+  兩者動能相同，由 $K=Fd$ 得
+  \[
+    d_B=\frac{d_A}{4}=\frac54=1.25\,\mathrm{cm}\text{。}
+  \]
+}
+\DeclareSolution{6}{
+  \textbf{答案：C。} 最大速率時，引擎牽引力與摩擦力平衡。
+  $P=480\times750=3.6\times10^5\,\mathrm W$，
+  $144\,\mathrm{km/h}=40\,\mathrm{m/s}$，所以
+  \[
+    P=\mu mgv
+    \quad\Rightarrow\quad
+    \mu=\frac{3.6\times10^5}{10000\times10\times40}=0.09\text{。}
+  \]
+}
+\DeclareSolution{7}{
+  \textbf{答案：B。} 裝貨後總質量為 $40000\,\mathrm{kg}$，是原來的4倍。
+  在功率與摩擦係數不變時，$v_{\max}=P/(\mu mg)$，故
+  \[
+    v_{\max}'=\frac{40}{4}=10\,\mathrm{m/s}\text{。}
+  \]
+}
+\DeclareSolution{8}{
+  \textbf{答案：A（依選項解作近地圓軌道，忽略地球自轉）。}
+  近地圓軌道速率滿足 $v_c^2=GM/R$，逃脫速率滿足 $v_e^2=2GM/R$，
+  因此多出的能量為
+  \[
+    \Delta K=\frac12m(v_e^2-v_c^2)=\frac{GMm}{2R}\text{。}
+  \]
+  原題「同步運動」用詞不明；若指地球同步軌道，尚須知道該軌道的半徑。
+}
+\DeclareSolution{9}{
+  \textbf{答案：D。} 由質心位置得 $r_A=3R/4$、$r_B=R/4$。
+  兩星角速度相同，由引力提供向心力得
+  \[
+    \omega^2=\frac{G(m+3m)}{R^3}=\frac{4Gm}{R^3}\text{。}
+  \]
+  故系統角動量為
+  \[
+    L=(mr_A^2+3mr_B^2)\omega
+    =\frac34mR^2\sqrt{\frac{4Gm}{R^3}}
+    =\frac32\sqrt{Gm^3R}\text{。}
+  \]
+}
+\DeclareSolution{10}{
+  \textbf{答案：B。} 雙星的重力位能為 $U=-3Gm^2/R$。
+  圓軌道的總動能 $K=-U/2=3Gm^2/(2R)$，所以
+  \[
+    E=K+U=-\frac{3Gm^2}{2R}\text{。}
+  \]
+}
+\DeclareSolution{11}{
+  \begin{samepage}
+  \textbf{答案：E。} 依選項採用磁鐵位置固定的理想化模型。
+  吸引力 $F_B=B/R^2$ 對應位能 $U(R)=-B/R$，故
+  \[
+    \frac12mv^2=U(4r)-U(r)
+    =-\frac B{4r}+\frac Br=\frac{3B}{4r}
+    \quad\Rightarrow\quad v=\sqrt{\frac{3B}{2rm}}\text{。}
+  \]
+  若磁鐵及右側鋼珠均可自由反衝，則不能忽略它們的動能；原題需補充固定條件。
+  \end{samepage}
+}
+\DeclareSolution{12}{
+  \textbf{答案：D。} 沿用前題的固定磁鐵模型。
+  依題設，碰撞後只有最右球運動，故它取得前題的動能 $3B/(4r)$。
+  此球原先中心距磁鐵表面為 $3r$，到無窮遠須增加位能 $B/(3r)$，所以
+  \[
+    \frac12mv_\infty^2=\frac{3B}{4r}-\frac B{3r}
+    =\frac{5B}{12r}
+    \quad\Rightarrow\quad v_\infty=\sqrt{\frac{5B}{6rm}}\text{。}
+  \]
+}
+\DeclareSolution{13}{
+  \textbf{答案：A、B、C、D。}
+  完全彈性碰撞使系統總動能與總動量向量守恆。
+  又因恢復係數為1，
+  \[
+    v_1'-v_2'=-(v_1-v_2)\text{，}
+  \]
+  相對速度量值不變、方向反轉，故 E 錯。
+  C 依「總動量向量不變」理解；總動量恰為零時，零向量沒有方向。
+}
+\DeclareSolution{14}{
+  \textbf{答案：A、C。} 對懸掛點而言，$L=m\ell v$。
+  擺球由 A 或 B 向最低點 O 運動時，重力位能轉成動能，速率與角動量量值都增加。
+  A 到 B 則先增後減，不能選 E。
+}
+\DeclareSolution{15}{
+  \textbf{答案：A、C。}
+  動能為 $\tfrac12mv^2$，近地表重力位能為 $mgh$。
+  B 的 $-k\Delta x$ 是彈力，彈力位能應為 $\tfrac12k(\Delta x)^2$；
+  D 的 $GMm/R^2$ 是重力大小，重力位能應為 $-GMm/R$；
+  轉動能為 $\tfrac12I\omega^2$，並非 $mv\omega$。
+}
+\DeclareSolution{16}{
+  \textbf{答案：A、C、D、E。} 採用輕繩或圓軌道內側的接觸模型。
+  無阻力時力學能守恆；恰能完成圓周運動時，最高點的繩張力（或正向力）為零，
+  故 $v_{\text{頂}}^2=gR$。由能量守恆得
+  \[
+    v_{\text{側}}^2=3gR\text{，}\qquad v_{\text{底}}^2=5gR\text{。}
+  \]
+  因而側面的向心力為 $mv_{\text{側}}^2/R=3mg$，最低點張力（或正向力）最大。
+  一般情況的最高點速率可大於 $\sqrt{gR}$，所以 B 錯。
+}
+\DeclareSolution{17}{
+  \textbf{答案：A、D。} 設入射物體質量為 $M$、速率為 $u$，
+  靜止小球碰撞後的速率為
+  \[
+    v=\frac{2M}{M+m}u\text{，}\qquad
+    \text{通過圓環須有 }v\geq\sqrt{5gR}\text{。}
+  \]
+  A～E 的碰後速率依序為
+  \[
+    4\sqrt{gR}\text{，}\quad\frac43\sqrt{gR}\text{，}\quad
+    \frac{4\sqrt2}{3}\sqrt{gR}\text{，}\quad
+    \frac83\sqrt{gR}\text{，}\quad\frac{200}{101}\sqrt{gR}\text{，}
+  \]
+  僅 A、D 達到門檻。
+}
+\DeclareSolution{18.1}{
+  \textbf{答案：一樣多。}
+  力沿運動方向且為定值時，$W=F\Delta x$。
+  前、後兩段的位移相同，故做功相同。
+}
+\DeclareSolution{18.2}{
+  \textbf{答案：前半段較多。}
+  球持續加速，前半段速率較小，通過相同位移所需時間較長。
+  由 $W=P\Delta t$，功率固定時，前半段做功較多。
+}
+\DeclareSolution{19.1}{
+  \textbf{答案：角動量量值 $4\sqrt6\,\mathrm{kg\,m^2/s}$。}
+  將題目30、40 cm解讀為彈簧\textbf{總長}。
+  靜止懸掛時 $k(0.30-0.20)=mg=100$，得 $k=1000\,\mathrm{N/m}$。
+  旋轉時彈力 $F=k(0.40-0.20)=200\,\mathrm N$，故
+  \[
+    \cos\theta=\frac{mg}{F}=\frac12\text{，}\qquad
+    \rho=\ell\sin\theta=0.20\sqrt3\,\mathrm m\text{。}
+  \]
+  由 $F\sin\theta=mv^2/\rho$，得 $v=\sqrt6\,\mathrm{m/s}$。
+  固定端至小球的向量 $\vec r$ 長為 $\ell=0.40\,\mathrm m$，且垂直於速度，所以
+  \[
+    |\vec L|=m\ell v=10\times0.40\times\sqrt6
+    =4\sqrt6\,\mathrm{kg\,m^2/s}\text{。}
+  \]
+  方向由 $\vec L=\vec r\times m\vec v$ 的右手定則決定；原圖未指定轉向。
+  對鉛直軸的分量 $L_z$ 不是本題所求的完整角動量。
+}
+\DeclareSolution{19.2}{
+  \textbf{答案：時變率量值 $20\sqrt3\,\mathrm{N\,m}$。}
+  彈簧力通過固定端，對固定端的力矩為零，只剩重力提供力矩：
+  \[
+    \frac{d\vec L}{dt}=\vec\tau=\vec r\times m\vec g\text{，}\qquad
+    \left|\frac{d\vec L}{dt}\right|=mg\rho
+    =100\times0.20\sqrt3=20\sqrt3\,\mathrm{N\,m}\text{。}
+  \]
+  方向依力矩的右手定則。角動量量值雖然不變，方向仍在改變，故向量時變率不為零。
+}
+\DeclareSolution{19.3}{
+  \begin{samepage}
+  \textbf{答案：$30\,\mathrm J$。} 小球在固定點下方
+  $\ell\cos\theta=0.40\times\tfrac12=0.20\,\mathrm m$，所以
+  \[
+    \begin{aligned}
+      K&=\tfrac12mv^2=\tfrac12\times10\times6=30\,\mathrm J\text{，}\\
+      U_s&=\tfrac12k(\ell-\ell_0)^2
+          =\tfrac12\times1000\times(0.20)^2=20\,\mathrm J\text{，}\\
+      U_g&=-mg\ell\cos\theta=-100\times0.20=-20\,\mathrm J\text{。}
+    \end{aligned}
+  \]
+  故 $E=K+U_s+U_g=30+20-20=30\,\mathrm J$。
+  \end{samepage}
+}
+\DeclareSolution{20.1}{
+  \textbf{答案：$\displaystyle u_{\min}=\frac{M+m}{m}\sqrt{5gR}$。}
+  設碰撞後最低點速率為 $V$。恰能繞完時，最高點繩張力為零，故 $v_{\text{頂}}^2=gR$。
+  從最低點升高 $2R$，由能量守恆得
+  \[
+    V^2=v_{\text{頂}}^2+4gR=5gR\text{。}
+  \]
+  碰撞瞬間水平方向動量守恆，$mu=(M+m)V$，代入即得上述最低速率。
+}
+\DeclareSolution{20.2}{
+  \textbf{答案：$\displaystyle\Delta E=\frac{5M(M+m)gR}{2m}$。}
+  代入20.1的最低子彈速率，碰撞時損失的能量為
+  \[
+    \begin{aligned}
+      \Delta E&=\frac12mu_{\min}^2-\frac12(M+m)V^2\\
+      &=\frac12\left[\frac{(M+m)^2}{m}-(M+m)\right]5gR
+        =\frac{5M(M+m)gR}{2m}\text{。}
+    \end{aligned}
+  \]
+}
+\DeclareSolution{20.3}{
+  \textbf{答案：$\displaystyle T=\frac92(M+m)g$。}
+  擺至 $60^\circ$ 時升高 $R(1-\cos60^\circ)=R/2$，所以
+  \[
+    v^2=5gR-2g\left(\frac R2\right)=4gR\text{。}
+  \]
+  徑向牛頓第二定律為
+  \[
+    T-(M+m)g\cos60^\circ=\frac{(M+m)v^2}{R}\text{，}
+  \]
+  故 $T=(4+\tfrac12)(M+m)g=\tfrac92(M+m)g$。
+}

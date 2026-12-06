@@ -2,9 +2,15 @@
 \documentclass[11pt,a4paper]{article}
 \input{../../../shared/preamble.tex}
 \showsolutionstrue
+\setCJKmainfont[AutoFakeBold=2]{Noto Serif TC}
+\makeatletter
+\renewcommand{\@oddfoot}{\hfil\textbf{【第\thepage 頁，共\pageref{exam:answerlastpage}頁】}\hfil}
+\let\@evenfoot\@oddfoot
+\makeatother
 \input{../src/solutions.tex}
 
 \begin{document}
-\begin{center}\textbf{詳解版}\end{center}
+\begin{center}\textbf{簡易詳解版}\end{center}
 \input{../src/questions.tex}
+\label{exam:answerlastpage}
 \end{document}
