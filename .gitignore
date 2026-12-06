@@ -1,0 +1,19 @@
+# 每份試卷的編譯產物與本機驗證資料。
+exams/*/build/
+
+# 防止從編輯器直接編譯時，暫存檔進入版本控制。
+*.aux
+*.log
+*.synctex.gz
+*.synctex(busy)
+*.fls
+*.fdb_latexmk
+*.xdv
+*.out
+*.toc
+*.nav
+*.snm
+
+# 系統檔案。
+Thumbs.db
+.DS_Store

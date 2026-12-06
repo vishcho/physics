@@ -1,0 +1,36 @@
+% 所有試卷共用的套件、字型與排版指令；以 XeLaTeX 編譯。
+\usepackage[margin=18mm]{geometry}
+\usepackage{xeCJK,amsmath,tikz,enumitem}
+\setCJKmainfont{Noto Serif TC}
+\usetikzlibrary{decorations.pathmorphing,arrows.meta}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\newcommand{\q}[2]{\par\textbf{#1.} #2\par}
+\newcommand{\opts}[5]{\noindent (A) #1\quad (B) #2\quad (C) #3\quad (D) #4\quad (E) #5\par\vspace{5pt}}
+\newcommand{\opt}[2]{\par (#1) #2}
+\graphicspath{{../src/figures/}}
+
+% 兩個入口共用題目，由各自的開關控制是否顯示詳解。
+\newif\ifshowsolutions
+\newcommand{\DeclareSolution}[2]{%
+  \expandafter\newcommand\csname examSolution@#1\endcsname{#2}%
+}
+\newcommand{\ShowSolution}[1]{%
+  \ifshowsolutions
+    \par\smallskip
+    \noindent\textbf{第 #1 題詳解}\par\nopagebreak
+    \ifcsname examSolution@#1\endcsname
+      \csname examSolution@#1\endcsname
+    \else
+      詳解待補。%
+    \fi
+    \par\smallskip
+  \fi%
+}
+\newcommand{\AnswerSpace}[2]{%
+  \ifshowsolutions
+    \ShowSolution{#1}%
+  \else
+    \vspace{#2}%
+  \fi%
+}
