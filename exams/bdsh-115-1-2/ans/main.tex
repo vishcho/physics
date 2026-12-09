@@ -1,0 +1,17 @@
+% !TEX program = xelatex
+\documentclass[11pt,a4paper]{article}
+\input{../../../shared/preamble.tex}
+\showsolutionstrue
+% 變動字型未提供可按名稱載入的粗體，明確啟用中文粗體。
+\setCJKmainfont[AutoFakeBold=2]{Noto Serif TC}
+\makeatletter
+\renewcommand{\@oddfoot}{\hfil\textbf{【第\thepage 頁，共\pageref{exam:answerlastpage}頁】}\hfil}
+\let\@evenfoot\@oddfoot
+\makeatother
+\input{../src/solutions.tex}
+
+\begin{document}
+\begin{center}\textbf{簡易詳解版}\end{center}
+\input{../src/questions.tex}
+\label{exam:answerlastpage}
+\end{document}
