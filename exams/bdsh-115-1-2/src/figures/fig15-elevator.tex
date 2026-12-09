@@ -1,5 +1,6 @@
 % 圖（十五）：電梯 phyphox z-t 紀錄圖（圖甲、圖乙）
-\begin{tikzpicture}[font=\footnotesize]
+% 原圖面板長寬約 2.1:1；只縮放座標，文字維持原字級。
+\begin{tikzpicture}[font=\footnotesize,yscale=.68]
 \foreach \panel/\xoff/\ptitle in {A/0/圖甲, B/7.2/圖乙}{
   \begin{scope}[shift={(\xoff,0)}]
     % 座標映射：t in [0,30] -> x in [0,5.4] (0.18 cm/s); z in [8.5,11.0] -> y in [0,3.75] (1.5 cm per m/s^2)
@@ -71,5 +72,5 @@
     --(27.6,1.35)--(28.2,1.30)--(28.8,1.32)--(29.4,1.28)--(30.0,1.31);
 \end{scope}
 % 總圖號
-\node[font=\small] at (6.3,-1.05) {圖（十五）};
+\node[font=\small,below=32pt] at (6.3,0) {圖（十五）};
 \end{tikzpicture}
